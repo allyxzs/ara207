@@ -1,0 +1,16 @@
+{
+  "titulo": "Planejamento semanal do produto (fictício)",
+  "objetivo": "Decidir prioridades da semana e destravar o lançamento",
+  "duracaoMin": 45,
+  "participantes": ["Ana", "Bruno", "Carla", "Diego", "Elisa", "Fábio"],
+  "pauta": [
+    { "tema": "Abertura e objetivo", "responsavel": "Ana", "minutos": 5, "objetivo": "alinhar o que sai decidido hoje", "tipo": "informe" },
+    { "tema": "Prioridades da semana", "responsavel": "Bruno", "minutos": 15, "objetivo": "decidir as 3 prioridades", "tipo": "decisão" },
+    { "tema": "Bloqueio do lançamento", "responsavel": "Carla", "minutos": 15, "objetivo": "destravar a dependência de infra", "tipo": "decisão" },
+    { "tema": "Riscos e próximos passos", "responsavel": "Ana", "minutos": 5, "objetivo": "registrar donos e prazos", "tipo": "discussão" }
+  ],
+  "decisoes": [
+    { "texto": "Congelar escopo da versão 2.1", "responsavel": "Bruno", "prazo": "2026-12-18" },
+    { "texto": "Revisar custos de infra", "responsavel": "Carla", "prazo": "2026-12-19" }
+  ]
+}
