@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="52" fill="#070a02"/>
+<circle cx="120" cy="112" r="66" fill="none" stroke="#1a2e05" stroke-width="20"/>
+<circle cx="120" cy="112" r="66" fill="none" stroke="#a3e635" stroke-width="20" stroke-linecap="round" stroke-dasharray="320 415" transform="rotate(-90 120 112)"/>
+<line x1="120" y1="112" x2="120" y2="66" stroke="#f7fee7" stroke-width="9" stroke-linecap="round"/>
+<line x1="120" y1="112" x2="152" y2="128" stroke="#f7fee7" stroke-width="9" stroke-linecap="round"/>
+<text x="120" y="216" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#a3e635">207</text>
+</svg>
